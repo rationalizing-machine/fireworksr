@@ -1,1 +1,1 @@
-### Thingking Machine (fireworksr)
+### Rationalizing Machine (fireworksr)
